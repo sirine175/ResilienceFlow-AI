@@ -1,21 +1,74 @@
 name: resilienceflow
 
+x-service-common: &service-common
+  image: resilienceflow-service:1.0
+  build:
+    context: .
+    dockerfile: Dockerfile
+  restart: unless-stopped
+  volumes:
+    - banking-data:/app/data
+  networks:
+    - resilienceflow-network
+
 services:
   auth:
-    build:
-      context: .
-      dockerfile: Dockerfile
-    image: resilienceflow-service:1.0
+    <<: *service-common
     container_name: resilienceflow-auth
     environment:
       SERVICE_NAME: auth
-      SERVICE_VERSION: "1.0.0"
+      DB_PATH: /app/data/banking.db
     ports:
       - "127.0.0.1:8001:8000"
-    restart: unless-stopped
-    networks:
-      - resilienceflow-network
+
+  customer:
+    <<: *service-common
+    container_name: resilienceflow-customer
+    environment:
+      SERVICE_NAME: customer
+      DB_PATH: /app/data/banking.db
+    ports:
+      - "127.0.0.1:8002:8000"
+
+  account:
+    <<: *service-common
+    container_name: resilienceflow-account
+    environment:
+      SERVICE_NAME: account
+      DB_PATH: /app/data/banking.db
+    ports:
+      - "127.0.0.1:8003:8000"
+
+  payment:
+    <<: *service-common
+    container_name: resilienceflow-payment
+    environment:
+      SERVICE_NAME: payment
+      DB_PATH: /app/data/banking.db
+    ports:
+      - "127.0.0.1:8004:8000"
+
+  transfer:
+    <<: *service-common
+    container_name: resilienceflow-transfer
+    environment:
+      SERVICE_NAME: transfer
+      DB_PATH: /app/data/banking.db
+    ports:
+      - "127.0.0.1:8005:8000"
+
+  notification:
+    <<: *service-common
+    container_name: resilienceflow-notification
+    environment:
+      SERVICE_NAME: notification
+      DB_PATH: /app/data/banking.db
+    ports:
+      - "127.0.0.1:8006:8000"
 
 networks:
   resilienceflow-network:
     driver: bridge
+
+volumes:
+  banking-data:

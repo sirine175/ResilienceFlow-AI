@@ -39,3 +39,7 @@ def info():
         "version": SERVICE_VERSION,
         "environment": "simulation"
     }
+
+from services.common.routes import build_router
+
+app.include_router(build_router(SERVICE_NAME))

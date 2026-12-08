@@ -1,0 +1,27 @@
+{
+  "directed": true,
+  "edge_direction": "caller_to_dependency",
+  "nodes": [
+    {"id": "auth", "type": "microservice", "port": 8001},
+    {"id": "customer", "type": "microservice", "port": 8002},
+    {"id": "account", "type": "microservice", "port": 8003},
+    {"id": "payment", "type": "microservice", "port": 8004},
+    {"id": "transfer", "type": "microservice", "port": 8005},
+    {"id": "notification", "type": "microservice", "port": 8006},
+    {"id": "database", "type": "database"}
+  ],
+  "edges": [
+    {"source": "auth", "target": "customer"},
+    {"source": "payment", "target": "auth"},
+    {"source": "payment", "target": "account"},
+    {"source": "payment", "target": "notification"},
+    {"source": "transfer", "target": "auth"},
+    {"source": "transfer", "target": "account"},
+    {"source": "transfer", "target": "notification"},
+    {"source": "customer", "target": "database"},
+    {"source": "account", "target": "database"},
+    {"source": "payment", "target": "database"},
+    {"source": "transfer", "target": "database"},
+    {"source": "notification", "target": "database"}
+  ]
+}
