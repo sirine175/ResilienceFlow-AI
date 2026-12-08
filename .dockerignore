@@ -1,0 +1,11 @@
+.venv/
+.git/
+data/
+models/
+results/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+.vscode/
+.env
+*.log

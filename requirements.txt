@@ -1,0 +1,8 @@
+﻿fastapi
+uvicorn
+httpx
+prometheus-client
+psutil
+pydantic
+python-dotenv
+pytest
