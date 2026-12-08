@@ -66,9 +66,28 @@ services:
     ports:
       - "127.0.0.1:8006:8000"
 
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    container_name: resilienceflow-prometheus
+    ports:
+      - "127.0.0.1:9090:9090"
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus
+    command:
+      - "--config.file=/etc/prometheus/prometheus.yml"
+      - "--storage.tsdb.path=/prometheus"
+      - "--storage.tsdb.retention.time=30d"
+      - "--storage.tsdb.retention.size=2GB"
+    restart: unless-stopped
+    networks:
+      - resilienceflow-network
+
 networks:
   resilienceflow-network:
     driver: bridge
 
 volumes:
+  prometheus-data:
   banking-data:
+

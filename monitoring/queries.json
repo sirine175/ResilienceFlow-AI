@@ -1,0 +1,15 @@
+{
+  "availability": "up{job=\"banking-microservices\"}",
+
+  "cpu_percent": "100 * rate(process_cpu_seconds_total{job=\"banking-microservices\"}[1m])",
+
+  "memory_mb": "process_resident_memory_bytes{job=\"banking-microservices\"} / 1024 / 1024",
+
+  "latency_p95_ms": "1000 * histogram_quantile(0.95, sum by (target_service, le) (rate(bank_http_request_duration_seconds_bucket[1m])))",
+
+  "request_throughput": "sum by (target_service) (rate(bank_http_requests_total[1m]))",
+
+  "error_rate_percent": "100 * (sum by (target_service) (rate(bank_http_requests_total{status=~\"5..\"}[1m])) or 0 * sum by (target_service) (rate(bank_http_requests_total[1m]))) / (sum by (target_service) (rate(bank_http_requests_total[1m])) > 0)",
+
+  "transaction_throughput": "sum by (target_service) (rate(bank_transactions_total[1m]))"
+}
