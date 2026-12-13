@@ -31,7 +31,7 @@
 
 ## Limitations
 
-CPU and memory metrics describe Python processes.
-Native Uvicorn logs remain unstructured.
-Centralized log ingestion is not implemented yet.
-Missing metric series must not be confused with zero.
+- CPU and memory metrics describe Python processes.
+- Native Uvicorn logs remain unstructured.
+- Centralized log ingestion is not implemented yet.
+- Missing metric series must not be confused with zero.
