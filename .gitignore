@@ -50,3 +50,5 @@ Thumbs.db
 # Test coverage
 .coverage
 htmlcov/
+
+.venv-ml/
