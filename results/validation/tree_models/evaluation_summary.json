@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "models_calibrated": 6,
+  "calibration_experiments": 12,
+  "evaluation_experiments": 12,
+  "same_lr_evaluation_corpus": true,
+  "models_refitted": false,
+  "test_accessed": false
+}

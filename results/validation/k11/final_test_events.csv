@@ -1,0 +1,4 @@
+horizon_seconds,algorithm,eligible_events,anticipated_events,event_recall,mean_anticipation_seconds,median_anticipation_seconds
+60,xgboost,46,46,1.0,43.04347826086956,50.0
+180,logistic_regression,44,40,0.9090909090909091,97.5,80.0
+300,random_forest,43,25,0.5813953488372093,159.6,180.0

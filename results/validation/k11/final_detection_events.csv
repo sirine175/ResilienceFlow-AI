@@ -1,0 +1,5 @@
+scenario,events,detected,event_recall,mean_delay_seconds
+S03,4,4,1.0,17.5
+S04,4,4,1.0,47.5
+S05,3,3,1.0,33.333333333333336
+S06,4,4,1.0,40.0

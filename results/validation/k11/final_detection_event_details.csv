@@ -1,0 +1,16 @@
+run_id,scenario,service,detected,detection_delay_seconds
+S03_10317_9763772d,S03,customer,True,0
+S03_10318_93284d6a,S03,auth,True,40
+S03_10319_05d5bafb,S03,account,True,20
+S03_10320_5d18ca0d,S03,customer,True,10
+S04_10417_3b69e51d,S04,customer,True,30
+S04_10418_3ccfe38e,S04,payment,True,20
+S04_10419_68e4776c,S04,account,True,110
+S04_10420_c18f2ea5,S04,customer,True,30
+S05_10517_37994dd8,S05,customer,True,30
+S05_10518_d166fb85,S05,payment,True,30
+S05_10519_3d1127c6,S05,account,True,40
+S06_10617_0dd22a2a,S06,customer,True,30
+S06_10618_cd8aa3da,S06,auth,True,50
+S06_10619_f57c7a29,S06,account,True,40
+S06_10620_980259ec,S06,customer,True,40

@@ -1,0 +1,24 @@
+{
+  "selection_metric": "f2",
+  "models": [
+    {
+      "horizon_seconds": 60,
+      "algorithm": "xgboost",
+      "artifact": "models/tree_models/calibrated/xgboost_60s_calibrated.joblib",
+      "validation_f2": 0.7248520710059172
+    },
+    {
+      "horizon_seconds": 180,
+      "algorithm": "logistic_regression",
+      "artifact": "models/logistic_regression/calibrated/lr_180s_standard_calibrated.joblib",
+      "validation_f2": 0.7529880478087649
+    },
+    {
+      "horizon_seconds": 300,
+      "algorithm": "random_forest",
+      "artifact": "models/tree_models/calibrated/random_forest_300s_calibrated.joblib",
+      "validation_f2": 0.8261986301369864
+    }
+  ],
+  "test_accessed": false
+}

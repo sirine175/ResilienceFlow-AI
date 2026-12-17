@@ -1,0 +1,7 @@
+algorithm,horizon_seconds,eligible_onsets,anticipated_onsets,event_recall,mean_anticipation_seconds,median_anticipation_seconds
+random_forest,60,22,22,1.0,45.45454545454545,60.0
+xgboost,60,22,22,1.0,45.45454545454545,60.0
+random_forest,180,21,18,0.8571428571428571,99.44444444444444,95.0
+xgboost,180,21,19,0.9047619047619048,96.3157894736842,80.0
+random_forest,300,11,11,1.0,190.0,190.0
+xgboost,300,11,11,1.0,191.8181818181818,190.0

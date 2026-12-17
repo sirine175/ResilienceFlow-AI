@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "test_experiments": 23,
+  "excluded_experiments": 1,
+  "test_observations": 9654,
+  "models_evaluated": 3,
+  "models_refitted": false,
+  "thresholds_modified": false,
+  "test_accessed": true
+}
