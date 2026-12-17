@@ -1,0 +1,17 @@
+﻿{
+    "sampling_seconds": 10,
+    "consecutive_samples": 3,
+    "prediction_horizons_seconds": [60, 180, 300],
+    "progressive_scenarios": ["S03", "S04", "S05"],
+    "thresholds": {
+        "latency_p95_ms": 750,
+        "memory_increase_mib": 64,
+        "cpu_percent": 50,
+        "error_rate_percent": 5
+    },
+    "minimum_error_rate_request_throughput": 0.5,
+    "exclude_initial_history_seconds": 60,
+    "thresholds_status": "provisional_experimental",
+    "prediction_target": "future_critical_degradation",
+    "require_same_run": true
+}

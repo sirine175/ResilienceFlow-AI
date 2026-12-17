@@ -1,0 +1,55 @@
+{
+  "planned_experiments": 120,
+  "ready_experiments": 120,
+  "coverage_percent": 100.0,
+  "splits": {
+    "train": 72,
+    "validation": 24,
+    "test": 24
+  },
+  "scenarios": {
+    "S01": 20,
+    "S02": 20,
+    "S03": 20,
+    "S04": 20,
+    "S05": 20,
+    "S06": 20
+  },
+  "skipped": [
+    {
+      "run_id": "S01_43_7ddcb12d",
+      "reason": "non_full_profile",
+      "profile": "pilot"
+    },
+    {
+      "run_id": "S02_44_fa2ca73a",
+      "reason": "non_full_profile",
+      "profile": "pilot"
+    },
+    {
+      "run_id": "S03_1010307_79435a08",
+      "reason": "non_full_profile",
+      "profile": "smoke"
+    },
+    {
+      "run_id": "S03_45_ae137abd",
+      "reason": "non_full_profile",
+      "profile": "pilot"
+    },
+    {
+      "run_id": "S04_46_e20caa62",
+      "reason": "non_full_profile",
+      "profile": "pilot"
+    },
+    {
+      "run_id": "S05_47_965b5e12",
+      "reason": "non_full_profile",
+      "profile": "pilot"
+    },
+    {
+      "run_id": "S06_48_e9e2069a",
+      "reason": "non_full_profile",
+      "profile": "pilot"
+    }
+  ]
+}

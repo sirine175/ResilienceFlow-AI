@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "partition": "train",
+  "available_experiments": 72,
+  "planned_experiments": 72,
+  "feature_rows": 27234,
+  "target_rows": 27234,
+  "feature_count": 113,
+  "elapsed_seconds": 124.712,
+  "partition_isolation": true,
+  "feature_target_alignment": true,
+  "feature_schema_validated": true
+}

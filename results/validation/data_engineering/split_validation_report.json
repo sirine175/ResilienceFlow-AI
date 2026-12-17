@@ -1,0 +1,18 @@
+{
+  "planned_experiments": 120,
+  "available_experiments": 120,
+  "processed_training_experiments": 72,
+  "feature_rows": 27234,
+  "feature_count": 113,
+  "checks": {
+    "120 unique planned experiments": true,
+    "72/24/24 split respected": true,
+    "Balanced scenarios per split": true,
+    "No experiment overlap": true,
+    "Training data isolated": true,
+    "Feature/target alignment": true,
+    "No identifiers in ML features": true,
+    "No target columns in ML features": true
+  },
+  "validation_and_test_evaluated": false
+}

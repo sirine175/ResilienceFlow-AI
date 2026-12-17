@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "partition": "train",
+  "initial_candidates": 7560,
+  "quality_candidates": 4968,
+  "excluded_known_critical_hits": 10,
+  "excluded_invalid_unknown": 0,
+  "final_candidates": 4958,
+  "strict_candidates": 1296,
+  "s01_candidates": 1080,
+  "independent_runs": 48,
+  "s01_independent_runs": 12,
+  "explained_memory_unknown": 3662,
+  "services_covered": true,
+  "s01_all_services_covered": true,
+  "validation_accessed": false,
+  "test_accessed": false,
+  "model_trained": false
+}
