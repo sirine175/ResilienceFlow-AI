@@ -1,0 +1,109 @@
+{
+  "status": "passed",
+  "algorithm": "IsolationForest",
+  "partition": "validation",
+  "calibration_scenario": "S01",
+  "calibration_phase": "observation",
+  "calibration_quantile": 0.95,
+  "quantile_method": "higher",
+  "decision_rule": "anomaly_score > threshold",
+  "minimum_feature_completeness": 0.8,
+  "minimum_cpu_history": 0.8,
+  "models_refitted": false,
+  "incident_labels_used_for_threshold": false,
+  "test_accessed": false,
+  "thresholds": {
+    "main": {
+      "account": {
+        "threshold": 0.5499999791331941,
+        "model_sha256": "3740de3f83eb832ba937bf13155c2e5f617c75ca5598eb516236119b6a747861",
+        "calibration_rows": 60,
+        "calibration_runs": 4,
+        "decision_rule": "score > threshold"
+      },
+      "auth": {
+        "threshold": 0.5595762759236739,
+        "model_sha256": "f1440bac4f28c086b9283893ab9e522021154d8323d374566ce4c482abf58591",
+        "calibration_rows": 60,
+        "calibration_runs": 4,
+        "decision_rule": "score > threshold"
+      },
+      "customer": {
+        "threshold": 0.5605303604801529,
+        "model_sha256": "00cb37b35712bd20f44896ba3be04b27f3f525c577e3fbe2f37c52ef26814434",
+        "calibration_rows": 60,
+        "calibration_runs": 4,
+        "decision_rule": "score > threshold"
+      },
+      "notification": {
+        "threshold": 0.47249399453014035,
+        "model_sha256": "30a600a5d65e10b16dc8f31308db8bf206e3da7be8ec992dc76733906e0b4d22",
+        "calibration_rows": 60,
+        "calibration_runs": 4,
+        "decision_rule": "score > threshold"
+      },
+      "payment": {
+        "threshold": 0.5372767504728062,
+        "model_sha256": "99737d3e28bd36386b121b17498d9e66d94f421bc7ee1512c4c263e4de51b828",
+        "calibration_rows": 60,
+        "calibration_runs": 4,
+        "decision_rule": "score > threshold"
+      },
+      "transfer": {
+        "threshold": 0.5397671790322325,
+        "model_sha256": "fd11d62ee202fa830b51b7392d43591c09c408836c8a755d2b92a015923be195",
+        "calibration_rows": 60,
+        "calibration_runs": 4,
+        "decision_rule": "score > threshold"
+      }
+    },
+    "strict": {
+      "account": {
+        "threshold": 0.5487383339174136,
+        "model_sha256": "ce86d081c89fb4e7fcb5290427123892fc219b4e92fb011c8fe63db746ddd562",
+        "calibration_rows": 60,
+        "calibration_runs": 4,
+        "decision_rule": "score > threshold"
+      },
+      "auth": {
+        "threshold": 0.5402543750337027,
+        "model_sha256": "3ec363a7ceb37f8e77f277c116f0ab48f549f7aad6e904a63573044a37612c24",
+        "calibration_rows": 60,
+        "calibration_runs": 4,
+        "decision_rule": "score > threshold"
+      },
+      "customer": {
+        "threshold": 0.5408872662287549,
+        "model_sha256": "580108223acff315faab03b11d8081b7061256c2980a5ee52198a08bb6982137",
+        "calibration_rows": 60,
+        "calibration_runs": 4,
+        "decision_rule": "score > threshold"
+      },
+      "notification": {
+        "threshold": 0.48404407635608215,
+        "model_sha256": "62c547d20dd1d140b072dae507eb25b4499f0e025dde1be7ec9640bdc5b70aac",
+        "calibration_rows": 60,
+        "calibration_runs": 4,
+        "decision_rule": "score > threshold"
+      },
+      "payment": {
+        "threshold": 0.5370309958060796,
+        "model_sha256": "d3ff697472d8617eb0415ff74fce356d127db92410ee2d708b61f333145c7bad",
+        "calibration_rows": 60,
+        "calibration_runs": 4,
+        "decision_rule": "score > threshold"
+      },
+      "transfer": {
+        "threshold": 0.5714799095852492,
+        "model_sha256": "550317b0bc9a8dfd9fb780352f2e89d47f9651b335a0759ab96762d4d0ff7e5c",
+        "calibration_rows": 60,
+        "calibration_runs": 4,
+        "decision_rule": "score > threshold"
+      }
+    }
+  },
+  "calibrated_models": 12,
+  "validation_score_rows": 18144,
+  "scored_rows": 16296,
+  "abstained_rows": 1848
+}

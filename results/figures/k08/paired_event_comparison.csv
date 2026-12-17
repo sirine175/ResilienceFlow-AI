@@ -1,0 +1,17 @@
+run_id,scenario,service,main,strict,strict_delay_gain_seconds
+S03_10313_45846b2f,S03,account,10,0,10
+S03_10314_fd596abc,S03,customer,10,10,0
+S03_10315_d862c06f,S03,auth,150,30,120
+S03_10316_48db4286,S03,account,10,10,0
+S04_10413_a322ff3a,S04,account,90,0,90
+S04_10414_617e4979,S04,customer,30,30,0
+S04_10415_08c44ecd,S04,payment,130,110,20
+S04_10416_241f7c8d,S04,account,130,130,0
+S05_10513_276a036c,S05,account,20,20,0
+S05_10514_84654093,S05,customer,30,30,0
+S05_10515_b2bee958,S05,payment,140,140,0
+S05_10516_79251558,S05,account,0,0,0
+S06_10613_835b23a8,S06,account,20,20,0
+S06_10614_2e8fed93,S06,customer,50,50,0
+S06_10615_9f19f815,S06,auth,40,20,20
+S06_10616_221bca25,S06,account,50,20,30

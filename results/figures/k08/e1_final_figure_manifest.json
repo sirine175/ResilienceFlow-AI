@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "experiment": "E1",
+  "new_figures": [
+    "fig14_e1_global_performance",
+    "fig15_e1_confusion_matrices",
+    "fig16_e1_delay_by_scenario",
+    "fig17_e1_recall_fpr_tradeoff",
+    "fig18_e1_detection_delay_boxplot",
+    "fig19_e1_operational_coverage",
+    "fig20_e1_event_detection_timeline",
+    "fig21_strong_correlations_by_service"
+  ],
+  "new_figure_count": 8,
+  "total_figures": 21,
+  "total_image_files": 42,
+  "strong_correlation_pairs": 174,
+  "strict_delay_reduction_percent": 85.16746411483254,
+  "report_document": "docs\\k08_e1_scientific_results.md",
+  "models_refitted": false,
+  "thresholds_modified": false,
+  "test_accessed": false
+}

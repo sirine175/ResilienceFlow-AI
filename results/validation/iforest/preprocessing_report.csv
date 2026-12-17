@@ -1,0 +1,13 @@
+service,cohort,rows,features,missing_before,missing_after,missing_percent_before,finite_values,observed_values_preserved,artifact
+account,main,828,26,0,0,0.0,True,True,models\iforest\preprocessing\account_main_imputer.joblib
+auth,main,828,28,0,0,0.0,True,True,models\iforest\preprocessing\auth_main_imputer.joblib
+customer,main,828,28,0,0,0.0,True,True,models\iforest\preprocessing\customer_main_imputer.joblib
+notification,main,828,25,0,0,0.0,True,True,models\iforest\preprocessing\notification_main_imputer.joblib
+payment,main,823,35,0,0,0.0,True,True,models\iforest\preprocessing\payment_main_imputer.joblib
+transfer,main,823,35,0,0,0.0,True,True,models\iforest\preprocessing\transfer_main_imputer.joblib
+account,strict,216,26,0,0,0.0,True,True,models\iforest\preprocessing\account_strict_imputer.joblib
+auth,strict,216,28,0,0,0.0,True,True,models\iforest\preprocessing\auth_strict_imputer.joblib
+customer,strict,216,28,0,0,0.0,True,True,models\iforest\preprocessing\customer_strict_imputer.joblib
+notification,strict,216,25,0,0,0.0,True,True,models\iforest\preprocessing\notification_strict_imputer.joblib
+payment,strict,216,35,0,0,0.0,True,True,models\iforest\preprocessing\payment_strict_imputer.joblib
+transfer,strict,216,35,0,0,0.0,True,True,models\iforest\preprocessing\transfer_strict_imputer.joblib

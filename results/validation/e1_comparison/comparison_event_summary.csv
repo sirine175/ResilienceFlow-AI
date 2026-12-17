@@ -1,0 +1,7 @@
+protocol,method,events,detected,event_recall,mean_delay_seconds,median_delay_seconds
+common,iforest_main,16,16,1.0,56.875,35.0
+common,iforest_strict,16,16,1.0,38.75,20.0
+common,thresholds,16,16,1.0,261.25,295.0
+operational,iforest_main,16,16,1.0,56.875,35.0
+operational,iforest_strict,16,16,1.0,38.75,20.0
+operational,thresholds,16,16,1.0,261.25,295.0

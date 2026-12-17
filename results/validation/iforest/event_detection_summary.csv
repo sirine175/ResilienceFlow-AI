@@ -1,0 +1,9 @@
+cohort,scenario,events,detected,mean_delay_seconds,median_delay_seconds,event_recall
+main,S03,4,4,45.0,10.0,1.0
+main,S04,4,4,95.0,110.0,1.0
+main,S05,4,4,47.5,25.0,1.0
+main,S06,4,4,40.0,45.0,1.0
+strict,S03,4,4,12.5,10.0,1.0
+strict,S04,4,4,67.5,70.0,1.0
+strict,S05,4,4,47.5,25.0,1.0
+strict,S06,4,4,27.5,20.0,1.0

@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "figures": [
+    "fig01_global_performance",
+    "fig02_confusion_matrices",
+    "fig03_detection_delays",
+    "fig04_correlation_account",
+    "fig05_correlation_auth",
+    "fig06_correlation_customer",
+    "fig07_correlation_notification",
+    "fig08_correlation_payment",
+    "fig09_correlation_transfer",
+    "fig10_temporal_s03",
+    "fig11_temporal_s04",
+    "fig12_temporal_s05",
+    "fig13_temporal_s06"
+  ],
+  "figure_count": 13,
+  "image_formats": [
+    "png",
+    "svg"
+  ],
+  "png_dpi": 300,
+  "correlation_method": "spearman",
+  "correlation_partition": "train",
+  "correlation_cohort": "main",
+  "performance_partition": "validation",
+  "strong_correlation_pairs": 174,
+  "temporal_examples": [
+    {
+      "scenario": "S03",
+      "run_id": "S03_10313_45846b2f",
+      "service": "account"
+    },
+    {
+      "scenario": "S04",
+      "run_id": "S04_10413_a322ff3a",
+      "service": "account"
+    },
+    {
+      "scenario": "S05",
+      "run_id": "S05_10513_276a036c",
+      "service": "account"
+    },
+    {
+      "scenario": "S06",
+      "run_id": "S06_10613_835b23a8",
+      "service": "account"
+    }
+  ],
+  "temporal_selection": "first run_id per scenario",
+  "models_refitted": false,
+  "thresholds_modified": false,
+  "test_accessed": false
+}

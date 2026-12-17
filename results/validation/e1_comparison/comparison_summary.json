@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "experiment": "E1",
+  "partition": "validation",
+  "methods": [
+    "thresholds",
+    "iforest_main",
+    "iforest_strict"
+  ],
+  "protocols": [
+    "common",
+    "operational"
+  ],
+  "labelled_observations": 3192,
+  "common_observations": 1104,
+  "positive_observations": 744,
+  "negative_observations": 2448,
+  "events_per_method": 16,
+  "baseline_rule": "instantaneous OR of four criteria",
+  "unknown_criteria_preserved": true,
+  "calibration_rows_excluded": true,
+  "thresholds_modified": false,
+  "models_refitted": false,
+  "test_accessed": false
+}
