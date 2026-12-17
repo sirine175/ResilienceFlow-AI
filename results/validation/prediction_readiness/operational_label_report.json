@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "protocol": "operational_prediction_v1",
+  "sampling_seconds": 10,
+  "confirmation_samples": 3,
+  "horizons_seconds": [
+    60,
+    180,
+    300
+  ],
+  "all_scenarios_allowed": true,
+  "cross_phase_prediction_allowed": true,
+  "current_state_must_be_noncritical": true,
+  "original_targets_preserved": true,
+  "test_accessed": false,
+  "model_trained": false,
+  "partitions": {
+    "train": {
+      "rows": 27234,
+      "experiments": 72,
+      "current_state_eligible": 18153
+    },
+    "validation": {
+      "rows": 9072,
+      "experiments": 24,
+      "current_state_eligible": 5984
+    }
+  },
+  "partition_isolation": true
+}

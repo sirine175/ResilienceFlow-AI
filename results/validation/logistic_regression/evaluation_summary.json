@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "partition": "validation_evaluation",
+  "evaluation_runs": 12,
+  "calibration_evaluation_disjoint": true,
+  "evaluated_models": 6,
+  "known_target_evaluations": 10842,
+  "validation_split_sha256": "9fa46cc38306192e524764ee262c6123befa052afa905cee05b2636dbdabade4",
+  "event_protocol": "first_confirmed_onset_associated_with_positive_target",
+  "models_refitted": false,
+  "thresholds_modified": false,
+  "test_accessed": false,
+  "report": "docs\\k09_logistic_regression_evaluation.md"
+}

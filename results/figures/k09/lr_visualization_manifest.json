@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "new_figures": [
+    "fig15_lr_roc_curves",
+    "fig16_lr_precision_recall",
+    "fig17_lr_reliability_diagrams",
+    "fig18_lr_confusion_matrices",
+    "fig19_lr_threshold_optimization",
+    "fig20_lr_signed_coefficients",
+    "fig21_lr_anticipation_boxplots",
+    "fig22_lr_temporal_prediction_examples",
+    "fig23_lr_normal_false_positives",
+    "fig24_lr_brier_comparison"
+  ],
+  "new_figure_count": 10,
+  "total_k09_figures": 24,
+  "total_k09_image_files": 48,
+  "temporal_examples": [
+    {
+      "horizon_seconds": 60,
+      "run_id": "S03_10314_fd596abc",
+      "scenario": "S03",
+      "service": "auth",
+      "onset_epoch": 1797414370
+    },
+    {
+      "horizon_seconds": 180,
+      "run_id": "S03_10314_fd596abc",
+      "scenario": "S03",
+      "service": "auth",
+      "onset_epoch": 1797414370
+    },
+    {
+      "horizon_seconds": 300,
+      "run_id": "S03_10314_fd596abc",
+      "scenario": "S03",
+      "service": "auth",
+      "onset_epoch": 1797414370
+    }
+  ],
+  "temporal_selection": "first eligible progressive onset by sorted keys",
+  "models_refitted": false,
+  "thresholds_modified": false,
+  "test_accessed": false,
+  "report": "docs\\k09_lr_scientific_discussion.md"
+}

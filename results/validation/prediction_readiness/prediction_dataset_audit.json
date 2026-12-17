@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "train_rows": 27234,
+  "validation_rows": 9072,
+  "partition_isolation": true,
+  "feature_target_alignment": true,
+  "horizon_consistency": true,
+  "protocol_contradictions": 0,
+  "lost_conditional_labels": 0,
+  "figure_count": 5,
+  "figures": [
+    "fig01_prediction_protocol_comparison",
+    "fig02_label_distribution_train",
+    "fig03_label_distribution_validation",
+    "fig04_scenario_coverage_heatmap",
+    "fig05_prediction_class_imbalance"
+  ],
+  "report_path": "docs\\k09_prediction_dataset_audit.md",
+  "test_accessed": false,
+  "model_trained": false
+}

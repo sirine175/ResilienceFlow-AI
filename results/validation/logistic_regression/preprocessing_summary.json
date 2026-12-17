@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "partition": "train",
+  "protocol": "operational_prediction_v1",
+  "sklearn_version": "1.9.1",
+  "numeric_imputation": "median",
+  "numeric_scaling": "StandardScaler",
+  "categorical_encoding": "OneHotEncoder",
+  "categorical_features": [
+    "service"
+  ],
+  "oversampling": false,
+  "validation_accessed": false,
+  "test_accessed": false,
+  "classifier_trained": false,
+  "horizons": {
+    "60": {
+      "horizon_seconds": 60,
+      "training_rows": 14718,
+      "positive": 511,
+      "negative": 14207,
+      "numeric_features": 69,
+      "one_hot_features": 6,
+      "transformed_features": 75,
+      "missing_before": 79528,
+      "missing_after": 0,
+      "weight_negative": 0.5179840923488421,
+      "weight_positive": 14.401174168297455,
+      "artifact": "models\\logistic_regression\\preprocessing\\lr_60s_preprocessor.joblib",
+      "artifact_sha256": "2ca42c667c8000b1dd091b24c8f89b0e9636141786fe4c6120260c5ef2b8a218"
+    },
+    "180": {
+      "horizon_seconds": 180,
+      "training_rows": 10771,
+      "positive": 1171,
+      "negative": 9600,
+      "numeric_features": 59,
+      "one_hot_features": 6,
+      "transformed_features": 65,
+      "missing_before": 40128,
+      "missing_after": 0,
+      "weight_negative": 0.5609895833333334,
+      "weight_positive": 4.599060631938514,
+      "artifact": "models\\logistic_regression\\preprocessing\\lr_180s_preprocessor.joblib",
+      "artifact_sha256": "3426a5c14a9bbdd2e3c97dceae0931996bc6858fa3123e0feb9a1a72d198e504"
+    },
+    "300": {
+      "horizon_seconds": 300,
+      "training_rows": 7419,
+      "positive": 1354,
+      "negative": 6065,
+      "numeric_features": 52,
+      "one_hot_features": 6,
+      "transformed_features": 58,
+      "missing_before": 0,
+      "missing_after": 0,
+      "weight_negative": 0.6116240725474031,
+      "weight_positive": 2.7396602658788773,
+      "artifact": "models\\logistic_regression\\preprocessing\\lr_300s_preprocessor.joblib",
+      "artifact_sha256": "f82d35228c2371957d46856453419963307de1873e361231ac9d2e93f9539c61"
+    }
+  },
+  "saved_preprocessors": 3,
+  "serialization_verified": true,
+  "figures": [
+    "fig12_balanced_class_weights",
+    "fig13_missing_values_before_imputation",
+    "fig14_standardization_distributions"
+  ],
+  "figure_count": 3,
+  "report_path": "docs\\k09_supervised_preprocessing.md"
+}

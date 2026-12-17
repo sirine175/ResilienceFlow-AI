@@ -1,0 +1,4 @@
+horizon_seconds,training_rows,positive,negative,candidates,selected,excluded,strong_pairs
+60,14718,511,14207,96,69,27,118
+180,10771,1171,9600,96,59,37,105
+300,7419,1354,6065,96,52,44,90
