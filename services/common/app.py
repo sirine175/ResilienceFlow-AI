@@ -47,3 +47,7 @@ app.include_router(build_router(SERVICE_NAME))
 from services.common.metrics import instrument_app
 
 instrument_app(app, SERVICE_NAME)
+
+from services.common.faults import build_fault_router
+
+app.include_router(build_fault_router())

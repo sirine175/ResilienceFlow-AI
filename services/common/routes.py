@@ -1,7 +1,8 @@
 ﻿import sqlite3
+from services.common.faults import apply_fault
 
 import httpx
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Depends
 from pydantic import BaseModel, Field
 
 from services.common.database import get_connection
@@ -191,7 +192,7 @@ def execute_transaction(
 
 
 def build_router(service_name):
-    router = APIRouter(tags=[service_name])
+    router = APIRouter(tags=[service_name], dependencies=[Depends(apply_fault)])
 
     if service_name == "customer":
 

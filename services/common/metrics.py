@@ -41,6 +41,9 @@ def instrument_app(app, service_name):
         request: Request,
         call_next
     ):
+        if request.url.path.startswith("/simulation/"):
+            return await call_next(request)
+
         if request.url.path in {
             "/metrics", "/health", "/docs",
             "/openapi.json", "/redoc"
@@ -109,4 +112,3 @@ def instrument_app(app, service_name):
                 "Content-Type": CONTENT_TYPE_LATEST
             }
         )
-
