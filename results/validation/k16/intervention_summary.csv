@@ -1,0 +1,4 @@
+phase,requests,successful_requests,mean_latency_ms
+baseline,3,3,48.647533364904426
+incident,3,0,19.466300029307604
+recovery,3,3,9.324199985712767

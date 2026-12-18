@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "dataset": "RCAEval RE1-OB",
+  "evaluated_cases": 121,
+  "excluded_cases": 4,
+  "baseline_window_seconds": 120,
+  "incident_window_seconds": 120,
+  "graph_available": false,
+  "external_training": false,
+  "ground_truth_used_for_ranking": false,
+  "random_baseline": "exact_expected_metrics"
+}

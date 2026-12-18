@@ -1,0 +1,24 @@
+{
+  "service": "account",
+  "signal_type": "detected_anomaly",
+  "priority": "P1",
+  "level": "Critical",
+  "priority_score": 87.69,
+  "business_criticality": 5,
+  "technical_urgency": 1.0,
+  "potential_impact": 0.3846,
+  "potentially_affected": [
+    "payment",
+    "transfer"
+  ],
+  "prediction_probability": null,
+  "prediction_horizon_seconds": null,
+  "symptom": "HTTP errors",
+  "action": "dependency_health_check",
+  "recommendation": "Verifier la disponibilite des services dependants et analyser les erreurs HTTP.",
+  "verification": "Verifier la diminution du taux d'erreur.",
+  "target_service": "account",
+  "execution_mode": "simulation",
+  "human_approval_required": true,
+  "action_executed": false
+}

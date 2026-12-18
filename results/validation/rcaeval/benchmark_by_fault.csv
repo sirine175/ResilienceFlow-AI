@@ -1,0 +1,11 @@
+method,fault_type,cases,top1_accuracy,top3_accuracy,mrr
+random_baseline,cpu,21,0.08333333333333333,0.25,0.25860088985088986
+random_baseline,delay,25,0.08333333333333331,0.25,0.25860088985088986
+random_baseline,disk,25,0.08307692307692306,0.24923076923076923,0.25804188119572735
+random_baseline,loss,25,0.08333333333333331,0.25,0.25860088985088986
+random_baseline,mem,25,0.08333333333333331,0.25,0.25860088985088986
+statistical_temporal,cpu,21,1.0,1.0,1.0
+statistical_temporal,delay,25,0.6,1.0,0.7666666666666667
+statistical_temporal,disk,25,0.84,1.0,0.9133333333333333
+statistical_temporal,loss,25,0.72,0.8,0.792
+statistical_temporal,mem,25,0.72,1.0,0.84

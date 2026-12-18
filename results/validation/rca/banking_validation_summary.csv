@@ -1,0 +1,3 @@
+method,experiments,top1_accuracy,top3_accuracy,mrr,abstentions
+severity_only,16,0.25,0.8125,0.5020833333333333,0
+temporal_graph_rca,16,0.3125,0.75,0.5385416666666667,0

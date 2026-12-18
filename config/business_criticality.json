@@ -1,0 +1,8 @@
+﻿{
+    "auth": 5,
+    "customer": 4,
+    "account": 5,
+    "payment": 5,
+    "transfer": 5,
+    "notification": 2
+}

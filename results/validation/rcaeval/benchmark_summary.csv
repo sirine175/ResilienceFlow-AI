@@ -1,0 +1,3 @@
+method,cases,top1_accuracy,top3_accuracy,mrr,abstentions,root_scoreable_rate
+random_baseline,121,0.08328035600762873,0.2498410680228862,0.25848539219486455,0,1.0
+statistical_temporal,121,0.768595041322314,0.9586776859504132,0.8578512396694215,0,1.0

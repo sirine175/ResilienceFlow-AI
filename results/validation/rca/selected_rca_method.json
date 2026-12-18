@@ -1,0 +1,8 @@
+{
+  "selected_method": "metric_deviation",
+  "selection_criterion": "validation_top1_and_mrr",
+  "validation_top1": 0.5625,
+  "validation_mrr": 0.724,
+  "diagnostic_window_seconds": 120,
+  "graph_usage": "impact analysis and alternative ranking"
+}
